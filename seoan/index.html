@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>목제 서안 제작도</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Malgun Gothic','Noto Sans KR',sans-serif;background:#e9e6df;color:#222;padding:24px;line-height:1.6}
+  .sheet{max-width:1000px;margin:0 auto;background:#fff;border:2px solid #222;padding:0}
+  /* 표제란 */
+  .titleblock{display:flex;border-bottom:2px solid #222}
+  .tb-main{flex:1;padding:18px 22px}
+  .tb-main h1{font-size:1.7rem;letter-spacing:.04em;margin-bottom:4px}
+  .tb-main .sub{color:#555;font-size:.92rem}
+  .tb-ref{width:190px;border-left:1px solid #999;padding:10px;text-align:center;font-size:.72rem;color:#666}
+  .tb-ref img{width:100%;border:1px solid #ccc;display:block;margin-bottom:4px}
+  .tb-spec{width:230px;border-left:2px solid #222;font-size:.8rem}
+  .tb-spec div{padding:6px 12px;border-bottom:1px solid #ccc;display:flex;justify-content:space-between}
+  .tb-spec div:last-child{border-bottom:0}
+  .tb-spec b{color:#000}
+  /* 섹션 */
+  .sec{border-bottom:1px solid #bbb;padding:16px 22px}
+  .sec-h{font-size:1.05rem;font-weight:700;margin-bottom:4px;padding-left:9px;border-left:5px solid #c0392b}
+  .sec-note{font-size:.82rem;color:#666;margin-bottom:10px;padding-left:14px}
+  .views{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;justify-content:space-around}
+  .view{flex:1;min-width:280px}
+  .view .cap{text-align:center;font-weight:700;font-size:.92rem;margin-top:2px;color:#333}
+  svg{display:block;width:100%;height:auto}
+  .details{display:flex;flex-wrap:wrap;gap:14px}
+  .detbox{flex:1;min-width:320px;border:1px solid #ddd;border-radius:6px;padding:8px}
+  /* 표 */
+  table{width:100%;border-collapse:collapse;font-size:.86rem}
+  th,td{border:1px solid #999;padding:7px 9px;text-align:center}
+  th{background:#f0ece2}
+  td.l{text-align:left}
+  .notes{font-size:.84rem;color:#444}
+  .notes li{margin:3px 0 3px 18px}
+  /* SVG 공통 스타일 */
+  .obj{fill:#f4ead4;stroke:#222;stroke-width:2.4;stroke-linejoin:round}
+  .obj2{fill:#ece0c4;stroke:#222;stroke-width:2.4;stroke-linejoin:round}
+  .none{fill:none;stroke:#222;stroke-width:2.4}
+  .thin{fill:none;stroke:#333;stroke-width:1.3}
+  .hidden{fill:none;stroke:#a99;stroke-width:1.4;stroke-dasharray:11 7}
+  .ctr{stroke:#2f7bd6;stroke-width:1;stroke-dasharray:20 5 4 5}
+  .dim{stroke:#c0392b;stroke-width:1.1;fill:none}
+  .ext{stroke:#c0392b;stroke-width:.8;fill:none}
+  .dt{fill:#c0392b;font-weight:700}
+  .lbl{fill:#222;font-weight:700}
+  .lead{stroke:#222;stroke-width:.9;fill:none}
+  @media print{body{background:#fff;padding:0}.sheet{border:1.5px solid #000;max-width:none}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- 표제란 -->
+  <div class="titleblock">
+    <div class="tb-main">
+      <h1>목제 서안 (木製書案) 제작도</h1>
+      <div class="sub">호림박물관 소장품 재현 · 조선 19세기 · 소나무(松) · 실척 1:1 기준 (도면은 축소)</div>
+    </div>
+    <div class="tb-ref" style="display:flex;flex-direction:column;justify-content:center;gap:6px">
+      <div style="font-size:.78rem;color:#444;font-weight:700">원 유물 사진</div>
+      <a href="https://horimmuseum.org/ko/collection/collections/65fa8a51482bd33533aa7180" target="_blank" rel="noopener" style="font-size:.78rem;color:#2f6fb5;word-break:keep-all">호림박물관 소장품<br>페이지에서 보기 →</a>
+      <div style="font-size:.68rem;color:#999">(사진 저작권: 호림박물관)</div>
+    </div>
+    <div class="tb-spec">
+      <div><span>전체 폭 (W)</span><b>720 mm</b></div>
+      <div><span>전체 깊이 (D)</span><b>273 mm</b></div>
+      <div><span>전체 높이 (H)</span><b>329 mm</b></div>
+      <div><span>단위</span><b>mm</b></div>
+    </div>
+  </div>
+
+  <!-- 3면도 -->
+  <div class="sec">
+    <div class="sec-h">1. 삼면도 (三面圖)</div>
+    <div class="sec-note">천판·측널은 주먹연귀, 층널·측널은 턱짜임. 치수 단위 mm.</div>
+    <div class="views">
+
+      <!-- 정면도 -->
+      <div class="view">
+        <svg viewBox="-95 -55 905 470">
+          <defs><marker id="a1" markerWidth="11" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#c0392b"/></marker></defs>
+          <!-- 부재 -->
+          <rect x="0" y="0" width="720" height="24" class="obj"/>
+          <rect x="0" y="0" width="24" height="329" class="obj2"/>
+          <rect x="696" y="0" width="24" height="329" class="obj2"/>
+          <rect x="24" y="224" width="672" height="18" class="obj"/>
+          <!-- 주먹연귀 코너 -->
+          <line x1="0" y1="0" x2="24" y2="24" class="thin"/>
+          <line x1="720" y1="0" x2="696" y2="24" class="thin"/>
+          <!-- 상세 A 표시 -->
+          <circle cx="12" cy="12" r="20" class="thin"/>
+          <text x="12" y="17" text-anchor="middle" font-size="16" class="lbl">A</text>
+          <!-- 치수: 전체폭 720 -->
+          <line x1="0" y1="329" x2="0" y2="378" class="ext"/>
+          <line x1="720" y1="329" x2="720" y2="378" class="ext"/>
+          <line x1="0" y1="368" x2="720" y2="368" class="dim" marker-start="url(#a1)" marker-end="url(#a1)"/>
+          <text x="360" y="362" text-anchor="middle" font-size="16" class="dt">720</text>
+          <!-- 전체높이 329 -->
+          <line x1="0" y1="0" x2="-52" y2="0" class="ext"/>
+          <line x1="0" y1="329" x2="-52" y2="329" class="ext"/>
+          <line x1="-42" y1="0" x2="-42" y2="329" class="dim" marker-start="url(#a1)" marker-end="url(#a1)"/>
+          <text x="-56" y="164" text-anchor="middle" font-size="16" class="dt" transform="rotate(-90 -56 164)">329</text>
+          <!-- 바닥~층널 윗면 105 -->
+          <line x1="720" y1="224" x2="778" y2="224" class="ext"/>
+          <line x1="720" y1="329" x2="778" y2="329" class="ext"/>
+          <line x1="768" y1="224" x2="768" y2="329" class="dim" marker-start="url(#a1)" marker-end="url(#a1)"/>
+          <text x="784" y="281" text-anchor="middle" font-size="15" class="dt" transform="rotate(-90 784 281)">105</text>
+          <!-- 천판 두께 24 -->
+          <line x1="720" y1="0" x2="748" y2="0" class="ext"/>
+          <line x1="720" y1="24" x2="748" y2="24" class="ext"/>
+          <line x1="740" y1="0" x2="740" y2="24" class="dim" marker-start="url(#a1)" marker-end="url(#a1)"/>
+          <text x="756" y="18" font-size="14" class="dt">24</text>
+          <!-- 라벨 -->
+          <line x1="360" y1="12" x2="360" y2="-30" class="lead"/><text x="360" y="-36" text-anchor="middle" font-size="15" class="lbl">천판 (天板)</text>
+          <line x1="12" y1="180" x2="-70" y2="200" class="lead"/><text x="-74" y="205" text-anchor="end" font-size="15" class="lbl">측널</text>
+          <line x1="500" y1="233" x2="560" y2="270" class="lead"/><text x="564" y="275" font-size="15" class="lbl">층널 (t18)</text>
+          <text x="360" y="410" text-anchor="middle" font-size="13" fill="#777">※ 풍혈(다리 아치)은 측면도·상세 B 참조</text>
+        </svg>
+        <div class="cap">정면도 (正面圖)</div>
+      </div>
+
+      <!-- 측면도 -->
+      <div class="view">
+        <svg viewBox="-80 -55 475 470">
+          <defs><marker id="a2" markerWidth="11" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#c0392b"/></marker></defs>
+          <line x1="136.5" y1="-20" x2="136.5" y2="345" class="ctr"/>
+          <!-- 측널 실루엣 (풍혈 포함) -->
+          <path d="M0,0 H273 V329 H228 V309 A124.65,124.65 0 0 0 45,309 V329 H0 Z" class="obj2"/>
+          <!-- 천판 -->
+          <rect x="0" y="0" width="273" height="24" class="obj"/>
+          <!-- 코너 연귀 -->
+          <line x1="0" y1="0" x2="24" y2="24" class="thin"/>
+          <line x1="273" y1="0" x2="249" y2="24" class="thin"/>
+          <!-- 층널 숨은선 -->
+          <line x1="21" y1="224" x2="251" y2="224" class="hidden"/>
+          <line x1="21" y1="242" x2="251" y2="242" class="hidden"/>
+          <!-- 상세 B 표시 -->
+          <circle cx="136.5" cy="300" r="20" class="thin"/>
+          <text x="136.5" y="305" text-anchor="middle" font-size="16" class="lbl">B</text>
+          <!-- 깊이 273 -->
+          <line x1="0" y1="0" x2="0" y2="-46" class="ext"/>
+          <line x1="273" y1="0" x2="273" y2="-46" class="ext"/>
+          <line x1="0" y1="-36" x2="273" y2="-36" class="dim" marker-start="url(#a2)" marker-end="url(#a2)"/>
+          <text x="136.5" y="-42" text-anchor="middle" font-size="16" class="dt">273</text>
+          <!-- 높이 329 -->
+          <line x1="273" y1="0" x2="325" y2="0" class="ext"/>
+          <line x1="273" y1="329" x2="325" y2="329" class="ext"/>
+          <line x1="315" y1="0" x2="315" y2="329" class="dim" marker-start="url(#a2)" marker-end="url(#a2)"/>
+          <text x="331" y="164" text-anchor="middle" font-size="16" class="dt" transform="rotate(-90 331 164)">329</text>
+          <!-- 풍혈 높이 60 -->
+          <line x1="136.5" y1="329" x2="136.5" y2="269" class="dim" marker-start="url(#a2)" marker-end="url(#a2)"/>
+          <text x="150" y="303" font-size="14" class="dt">60</text>
+          <!-- 하단 치수 체인: 다리45 / 풍혈183 / 다리45 -->
+          <line x1="0" y1="329" x2="0" y2="378" class="ext"/>
+          <line x1="45" y1="309" x2="45" y2="378" class="ext"/>
+          <line x1="228" y1="309" x2="228" y2="378" class="ext"/>
+          <line x1="273" y1="329" x2="273" y2="378" class="ext"/>
+          <line x1="0" y1="368" x2="45" y2="368" class="dim" marker-start="url(#a2)" marker-end="url(#a2)"/>
+          <text x="22" y="362" text-anchor="middle" font-size="13" class="dt">45</text>
+          <line x1="45" y1="368" x2="228" y2="368" class="dim" marker-start="url(#a2)" marker-end="url(#a2)"/>
+          <text x="136.5" y="362" text-anchor="middle" font-size="14" class="dt">183</text>
+          <line x1="228" y1="368" x2="273" y2="368" class="dim" marker-start="url(#a2)" marker-end="url(#a2)"/>
+          <text x="250" y="362" text-anchor="middle" font-size="13" class="dt">45</text>
+          <text x="240" y="230" font-size="13" fill="#777">층널</text>
+        </svg>
+        <div class="cap">측면도 (側面圖)</div>
+      </div>
+    </div>
+
+    <!-- 평면도 -->
+    <div class="views" style="margin-top:10px">
+      <div class="view" style="max-width:640px;margin:0 auto">
+        <svg viewBox="-95 -55 905 400">
+          <defs><marker id="a3" markerWidth="11" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#c0392b"/></marker></defs>
+          <rect x="0" y="0" width="720" height="273" class="obj"/>
+          <!-- 결합 깊이(연귀 위치) -->
+          <line x1="24" y1="0" x2="24" y2="273" class="hidden"/>
+          <line x1="696" y1="0" x2="696" y2="273" class="hidden"/>
+          <!-- 주먹장 위치 표시(좌우 끝, 5등분 눈금) -->
+          <g stroke="#c0392b" stroke-width="1.1">
+            <line x1="0" y1="54.6" x2="24" y2="54.6"/><line x1="0" y1="109.2" x2="24" y2="109.2"/>
+            <line x1="0" y1="163.8" x2="24" y2="163.8"/><line x1="0" y1="218.4" x2="24" y2="218.4"/>
+            <line x1="696" y1="54.6" x2="720" y2="54.6"/><line x1="696" y1="109.2" x2="720" y2="109.2"/>
+            <line x1="696" y1="163.8" x2="720" y2="163.8"/><line x1="696" y1="218.4" x2="720" y2="218.4"/>
+          </g>
+          <!-- 층널 숨은선 -->
+          <rect x="14" y="21" width="692" height="230" class="hidden"/>
+          <!-- 치수 -->
+          <line x1="0" y1="273" x2="0" y2="322" class="ext"/>
+          <line x1="720" y1="273" x2="720" y2="322" class="ext"/>
+          <line x1="0" y1="312" x2="720" y2="312" class="dim" marker-start="url(#a3)" marker-end="url(#a3)"/>
+          <text x="360" y="306" text-anchor="middle" font-size="16" class="dt">720</text>
+          <line x1="720" y1="0" x2="772" y2="0" class="ext"/>
+          <line x1="720" y1="273" x2="772" y2="273" class="ext"/>
+          <line x1="762" y1="0" x2="762" y2="273" class="dim" marker-start="url(#a3)" marker-end="url(#a3)"/>
+          <text x="778" y="136" text-anchor="middle" font-size="16" class="dt" transform="rotate(-90 778 136)">273</text>
+          <text x="360" y="150" text-anchor="middle" font-size="14" fill="#888">천판 평면 · 좌우 끝 = 주먹연귀 (상세 A)</text>
+        </svg>
+        <div class="cap">평면도 (平面圖)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 상세도 -->
+  <div class="sec">
+    <div class="sec-h">2. 결합·디자인 상세</div>
+    <div class="details">
+
+      <!-- 상세 A: 주먹연귀 -->
+      <div class="detbox">
+        <div class="cap" style="text-align:left;margin-bottom:4px">상세 A — 주먹연귀 (연귀 + 주먹장사개)</div>
+        <svg viewBox="-45 -45 650 300">
+          <defs><marker id="a4" markerWidth="10" markerHeight="8" refX="7" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,3 L0,6 z" fill="#c0392b"/></marker></defs>
+          <!-- 코너 단면 -->
+          <polygon points="0,0 160,0 120,40 0,40" class="obj"/>
+          <polygon points="160,0 160,210 120,210 120,40" class="obj2"/>
+          <line x1="160" y1="0" x2="120" y2="40" stroke="#c0392b" stroke-width="2"/>
+          <!-- 45도 표시 -->
+          <path d="M160,26 A26,26 0 0 1 141,7" class="thin"/>
+          <text x="150" y="26" font-size="13" class="dt">45°</text>
+          <!-- 주먹장 키(모식) -->
+          <polygon points="150,10 138,22 132,16 144,4" fill="#c9a24b" stroke="#7a5a12" stroke-width="1"/>
+          <polygon points="132,28 120,40 114,34 126,22" fill="#c9a24b" stroke="#7a5a12" stroke-width="1"/>
+          <!-- 두께 24 -->
+          <line x1="0" y1="0" x2="-30" y2="0" class="ext"/>
+          <line x1="0" y1="40" x2="-30" y2="40" class="ext"/>
+          <line x1="-20" y1="0" x2="-20" y2="40" class="dim" marker-start="url(#a4)" marker-end="url(#a4)"/>
+          <text x="-26" y="24" text-anchor="middle" font-size="13" class="dt" transform="rotate(-90 -26 24)">24</text>
+          <text x="30" y="60" font-size="13" class="lbl">천판</text>
+          <text x="168" y="120" font-size="13" class="lbl">측널</text>
+          <text x="70" y="150" font-size="12" fill="#7a5a12">주먹장(암·수)</text>
+
+          <!-- 주먹장 전개 (오른쪽) -->
+          <g transform="translate(300,0)">
+            <text x="130" y="-24" text-anchor="middle" font-size="13" class="lbl">주먹장 전개 (폭 273 · 5등분 예)</text>
+            <line x1="0" y1="120" x2="270" y2="120" class="thin"/>
+            <!-- 4 tails pointing up -->
+            <g fill="#f4ead4" stroke="#222" stroke-width="1.6">
+              <polygon points="10,120 45,120 51,82 4,82"/>
+              <polygon points="74,120 109,120 115,82 68,82"/>
+              <polygon points="138,120 173,120 179,82 132,82"/>
+              <polygon points="202,120 237,120 243,82 196,82"/>
+            </g>
+            <!-- 피치 54 -->
+            <line x1="27.5" y1="140" x2="91.5" y2="140" class="dim" marker-start="url(#a4)" marker-end="url(#a4)"/>
+            <text x="59" y="155" text-anchor="middle" font-size="12" class="dt">54</text>
+            <!-- 윗변 30 / 목 22 -->
+            <line x1="132" y1="72" x2="179" y2="72" class="dim" marker-start="url(#a4)" marker-end="url(#a4)"/>
+            <text x="155" y="67" text-anchor="middle" font-size="12" class="dt">30</text>
+            <line x1="138" y1="132" x2="173" y2="132" class="dim" marker-start="url(#a4)" marker-end="url(#a4)"/>
+            <text x="155" y="146" text-anchor="middle" font-size="12" class="dt">22</text>
+            <!-- 깊이(두께) 24 -->
+            <line x1="258" y1="82" x2="258" y2="120" class="dim" marker-start="url(#a4)" marker-end="url(#a4)"/>
+            <text x="272" y="105" font-size="12" class="dt">24</text>
+            <!-- 기울기 1:6 -->
+            <text x="10" y="76" font-size="12" class="dt">기울기 1:6</text>
+          </g>
+        </svg>
+        <div class="notes" style="margin-top:6px">
+          <b>주먹연귀 요령</b> — 겉면은 45° 연귀로 깔끔하게 맞추고, 속은 주먹장(더브테일)으로 물려 벌어짐을 막습니다.
+          부재 두께 <b>24</b>, 연귀 <b>45°</b>, 주먹장 기울기 <b>1:6</b>, 큰폭 <b>30</b> · 목 <b>22</b>, 피치 <b>54</b> (깊이 273을 5등분).
+        </div>
+      </div>
+
+      <!-- 상세 B: 풍혈 -->
+      <div class="detbox">
+        <div class="cap" style="text-align:left;margin-bottom:4px">상세 B — 풍혈 (風穴, 다리 아치)</div>
+        <svg viewBox="-55 -40 385 250">
+          <defs><marker id="a5" markerWidth="10" markerHeight="8" refX="7" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,3 L0,6 z" fill="#c0392b"/></marker></defs>
+          <line x1="136.5" y1="228" x2="136.5" y2="345" class="ctr"/>
+          <!-- 하단 패널 + 풍혈 -->
+          <path d="M0,240 H273 V329 H228 V309 A124.65,124.65 0 0 0 45,309 V329 H0 Z" class="obj2"/>
+          <!-- R 표시 -->
+          <line x1="136.5" y1="269" x2="205" y2="215" class="ext"/>
+          <text x="208" y="212" font-size="13" class="dt">R125</text>
+          <!-- 다리폭 45 / 풍혈폭 183 / 다리폭 45 -->
+          <line x1="0" y1="329" x2="0" y2="360" class="ext"/>
+          <line x1="45" y1="309" x2="45" y2="360" class="ext"/>
+          <line x1="228" y1="309" x2="228" y2="360" class="ext"/>
+          <line x1="273" y1="329" x2="273" y2="360" class="ext"/>
+          <line x1="0" y1="352" x2="45" y2="352" class="dim" marker-start="url(#a5)" marker-end="url(#a5)"/>
+          <text x="22" y="347" text-anchor="middle" font-size="12" class="dt">45</text>
+          <line x1="45" y1="352" x2="228" y2="352" class="dim" marker-start="url(#a5)" marker-end="url(#a5)"/>
+          <text x="136.5" y="347" text-anchor="middle" font-size="13" class="dt">183</text>
+          <line x1="228" y1="352" x2="273" y2="352" class="dim" marker-start="url(#a5)" marker-end="url(#a5)"/>
+          <text x="250" y="347" text-anchor="middle" font-size="12" class="dt">45</text>
+          <!-- 전체높이 60 -->
+          <line x1="136.5" y1="329" x2="136.5" y2="269" class="dim" marker-start="url(#a5)" marker-end="url(#a5)"/>
+          <text x="150" y="302" font-size="12" class="dt">60</text>
+          <!-- 다리 수직부 20 -->
+          <line x1="45" y1="329" x2="20" y2="329" class="ext"/>
+          <line x1="45" y1="309" x2="20" y2="309" class="ext"/>
+          <line x1="30" y1="329" x2="30" y2="309" class="dim" marker-start="url(#a5)" marker-end="url(#a5)"/>
+          <text x="14" y="322" font-size="12" class="dt">20</text>
+        </svg>
+        <div class="notes" style="margin-top:6px">
+          <b>풍혈 디자인</b> — 측널 하단 <b>273</b>폭에서 양쪽 다리폭 <b>45</b>씩 남기고, 가운데 <b>183</b>폭을 아치로 파냅니다.
+          다리 안쪽 수직 <b>20</b> → 반경 <b>R125</b> 원호 → 정점까지 전체높이 <b>60</b>. 좌우 대칭.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 자재 목록 -->
+  <div class="sec">
+    <div class="sec-h">3. 자재 목록 (재단표)</div>
+    <table>
+      <tr><th>부재</th><th>규격 (길이×폭×두께, mm)</th><th>수량</th><th>결합·비고</th></tr>
+      <tr><td class="l">천판 (天板)</td><td>720 × 273 × 24</td><td>1</td><td class="l">좌·우 끝 = 주먹연귀</td></tr>
+      <tr><td class="l">측널 (側板)</td><td>329 × 273 × 24</td><td>2</td><td class="l">상단 = 주먹연귀 / 하단 = 풍혈</td></tr>
+      <tr><td class="l">층널 (層板)</td><td>692 × 230 × 18</td><td>1</td><td class="l">측널에 턱짜임(홈) 결합</td></tr>
+    </table>
+  </div>
+
+  <!-- 주기 -->
+  <div class="sec" style="border-bottom:0">
+    <div class="sec-h">4. 주기 (註記)</div>
+    <ul class="notes">
+      <li>전체 치수(720×273×329)는 호림박물관 소장 원 유물과 <b>동일</b>하게 잡았습니다.</li>
+      <li>천판·측널은 <b>주먹연귀(연귀+주먹장사개)</b>, 층널·측널은 <b>턱짜임</b>으로 결합. 서랍·장식 없음(원 유물과 동일).</li>
+      <li>재종: <b>소나무(松)</b>. 두께는 천판·측널 24, 층널 18을 기준으로 하였으며 판재 사정에 따라 ±2 조정 가능.</li>
+      <li>주먹장 개수(5등분)와 풍혈 곡선(R125)은 대표 값이며, 폭에 맞춰 균등 재분할해도 무방합니다.</li>
+      <li>모든 곡선·짜임은 실물에 먹금(현치도)을 대고 최종 확인 후 가공 권장.</li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>
